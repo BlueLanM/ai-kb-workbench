@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Subtle custom scrollbars for multi-pane workbench */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.citation-prose p {
+  margin-bottom: 0.55rem;
+  line-height: 1.7;
+}
+
+.citation-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.citation-prose ul,
+.citation-prose ol {
+  margin: 0.35rem 0 0.6rem 1.25rem;
+}
+
+.citation-prose ul {
+  list-style-type: disc;
+}
+
+.citation-prose ol {
+  list-style-type: decimal;
+}
+
+.citation-prose li {
+  margin-bottom: 0.35rem;
+  line-height: 1.65;
+}
+
+.citation-prose blockquote {
+  border-left: 3px solid #6366f1;
+  background-color: #eef2ff;
+  color: #312e81;
+  padding: 0.55rem 0.85rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin-bottom: 0.7rem;
+  font-size: 0.85rem;
+}
+
+.citation-prose code {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.84em;
+}
+
+.citation-prose pre {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+}
+
+.citation-prose pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.citation-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  font-size: 0.85rem;
+}
+
+.citation-prose th,
+.citation-prose td {
+  border: 1px solid #cbd5e1;
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.citation-prose th {
+  background-color: #f1f5f9;
+}
