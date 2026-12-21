@@ -11,7 +11,10 @@ interface StoreSchema {
   evalCases: EvalCase[];
 }
 
-const DATA_DIR = path.join(process.cwd(), "data");
+// Vercel Serverless 文件系统仅 /tmp 可写；本地开发继续持久化在项目 data/ 目录
+const DATA_DIR = process.env.VERCEL
+  ? path.join("/tmp", "ai-kb-data")
+  : path.join(process.cwd(), "data");
 const STORE_PATH = path.join(DATA_DIR, "store.json");
 
 function createInitialStore(): StoreSchema {
